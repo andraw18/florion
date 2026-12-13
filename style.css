@@ -1636,9 +1636,10 @@ textarea {
 .partner-logos {
   display: flex;
   align-items: center;
-  gap: 5vw;
+  justify-content: space-between;
+  gap: 3vw;
   flex-wrap: wrap;
-  font-size: clamp(1.8rem, 4vw, 4.5rem);
+  font-size: clamp(min(6.1vw, 1.8rem), 4vw, 4.5rem);
   line-height: 1;
   font-weight: 800;
   border-block: 1px solid var(--rule);
