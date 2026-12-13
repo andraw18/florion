@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Florion — Сияние</title>
+<defs>
+  <linearGradient id="radiance" gradientUnits="userSpaceOnUse" x1="18" y1="79" x2="84" y2="18">
+    <stop stop-color="#5027A0"/>
+    <stop offset=".4" stop-color="#8950C9"/>
+    <stop offset=".73" stop-color="#C9489E"/>
+    <stop offset="1" stop-color="#ED7EA9"/>
+  </linearGradient>
+</defs>
+<rect x="5" y="5" width="90" height="90" rx="23" fill="#FAEBF7"/>
+<path d="M16 43a35 35 0 0 1 56-20M84 57a35 35 0 0 1-56 20" fill="none" stroke="url(#radiance)" stroke-width="5.2" stroke-linecap="round"/>
+<path d="M50 25C52 40 60 48 75 50 60 52 52 60 50 75 48 60 40 52 25 50 40 48 48 40 50 25Z" fill="url(#radiance)"/>
+</svg>

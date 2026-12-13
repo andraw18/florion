@@ -1,0 +1,42 @@
+@font-face {
+  font-family: Onest;
+  src: url("assets/onest-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Onest;
+  src: url("assets/onest-cyrillic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+.brand-arc,
+.brand-star {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  transition: transform .55s cubic-bezier(.27,.72,.22,1), opacity .24s;
+}
+.star-high,
+.star-low {
+  transform: scale(.06) rotate(-60deg);
+}
+.logo:is(:hover, :focus-visible) .brand-arc {
+  transform: rotate(65deg) scale(1.09);
+  transition-duration: .85s;
+}
+.logo:is(:hover, :focus-visible) .brand-star {
+  opacity: 1;
+  transition: transform .68s cubic-bezier(.28,1.52,.38,1), opacity .22s;
+}
+.logo:is(:hover, :focus-visible) .star-main {
+  transform: translate(-11px, 2px) scale(.68) rotate(90deg);
+}
+.logo:is(:hover, :focus-visible) .star-high {
+  transform: translate(12px,-14px) scale(.46) rotate(90deg);
+  transition-delay: .055s;
+}
+.logo:is(:hover, :focus-visible) .star-low {
+  transform: translate(12px,13px) scale(.39) rotate(90deg);
+  transition-delay: .12s;
+}
